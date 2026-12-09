@@ -153,6 +153,6 @@ If an item fails either check, rewrite that item. If no honest consequence for t
    - Otherwise save in the current folder, with a name built from the topic and the date, for example `ask-walk-in-customers-2026-01-15.md`.
    - This skill has no filing logic of its own. Do not create folder structures or invent a filing system.
 3. **Say where the file is**, in one line, after the answer.
-4. If the person wants to turn the answer into a project and has `saysheji-os-project-consultant` installed, that skill takes the saved file from here. Mention it in one line at most, and only if the answer points at multi-week work.
+4. If the person wants to turn the answer into a project and has `boss-pa-project-consultant` installed, that skill takes the saved file from here. Mention it in one line at most, and only if the answer points at multi-week work.
 
 Then stop. ⛔ Do not append advice on how to phrase questions, a comparison of their question with a better one, or a list of further things you could research. The answer is the product. If the person asks a follow-up about the answer, answer it normally.

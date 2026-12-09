@@ -54,7 +54,7 @@ It closes with a list of what was researched and every source, so you can check 
 
 - Research is only as fresh as the day it ran. Every answer carries its research date, and its last section names what will go stale first.
 - The saved file goes where your own workspace rules say notes go. With no such rules, it lands in the folder you are working in.
-- Want to turn an answer into a real project? Hand the saved file to `saysheji-os-project-consultant` if you have it installed.
+- Want to turn an answer into a real project? Hand the saved file to `boss-pa-project-consultant` if you have it installed.
 
 ## License
 
